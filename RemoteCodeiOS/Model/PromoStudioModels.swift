@@ -9,6 +9,8 @@ struct PromoStudioState: Decodable {
     var projects: [PromoStudioProject]
     var posts: [PromoStudioPost]
     var accounts: [PromoStudioAccount]
+    /// Connected YouTube channels (Promo Studio 1.7.1+)
+    var channels: [PromoStudioChannel]?
     var jobs: [String: PromoStudioJob]
     var settings: PromoStudioSettings
     var languages: [PromoStudioOption]
@@ -140,6 +142,10 @@ struct PromoStudioSettings: Decodable, Hashable {
     var canPostPictures: Bool?
     /// Posts can be planned for later (Promo Studio 1.6.0+); an older Mac would start them right away
     var canPlan: Bool?
+    /// Videos can also go to YouTube, and posts say where they go (Promo Studio 1.7.1+)
+    var canYouTube: Bool?
+    /// Channel new videos go to unless a post says otherwise; empty: none
+    var youtubeDefaultChannel: String?
 }
 
 struct PromoStudioProject: Decodable, Hashable, Identifiable {
@@ -190,6 +196,14 @@ struct PromoStudioAccount: Decodable, Hashable, Identifiable {
     var id: String { userId }
 }
 
+/// A YouTube channel connected on the Mac
+struct PromoStudioChannel: Decodable, Hashable, Identifiable {
+    var id: String
+    var title: String
+    var handle: String?
+    var thumbnailURL: String?
+}
+
 struct PromoStudioPost: Decodable, Hashable, Identifiable {
     var id: String
     /// nil: a standalone video that belongs to no project
@@ -229,6 +243,30 @@ struct PromoStudioPost: Decodable, Hashable, Identifiable {
     var canPostToFeed: Bool?
     /// Set when the post is made later (Promo Studio 1.6.0+)
     var plan: Plan?
+    /// The post's YouTube choice: nil follows the Mac's default, "" keeps it off YouTube (Promo Studio 1.7.1+)
+    var youtubeChannelId: String?
+    /// Title on YouTube; empty uses the post's title
+    var youtubeTitle: String?
+    /// The video once it is on YouTube
+    var youtube: YouTube?
+    /// Where it goes, as the Mac resolves it (null: not there)
+    var instagramAccountId: String?
+    var youtubeChannel: String?
+
+    struct YouTube: Decodable, Hashable {
+        var channelId: String
+        var videoId: String
+        /// What YouTube reports: public, private or unlisted
+        var privacy: String
+        /// YouTube publishes it itself at this time
+        var publishAt: Date?
+        /// YouTube kept it private: the Google Cloud project isn't audited, so it can't be made public
+        var locked: Bool?
+        var metrics: Metrics?
+
+        var isLive: Bool { privacy == "public" || privacy == "unlisted" }
+        var watchURL: URL? { URL(string: "https://youtube.com/shorts/\(videoId)") }
+    }
 
     enum Status: String, Decodable, Hashable {
         case draft, rendering, ready, scheduled, publishing, published, failed

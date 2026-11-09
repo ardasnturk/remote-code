@@ -35,7 +35,7 @@ struct PromoStudioPlanSection: View {
     @State private var working = false
 
     private var original: String { post.brief?.prompt ?? post.external?.request ?? "" }
-    private var hasAccount: Bool { store.account(for: post) != nil }
+    private var hasAccount: Bool { store.account(for: post) != nil || store.youtubeChannel(for: post) != nil }
 
     var body: some View {
         let plan = post.plan

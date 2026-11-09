@@ -200,6 +200,7 @@ struct PromoStudioNewVideoView: View {
 
     private var hasAccount: Bool {
         store.account(accountId.isEmpty ? nil : accountId) != nil || store.account(store.project(projectId.isEmpty ? nil : projectId)?.accountId) != nil
+            || (!image && store.defaultChannel != nil)
     }
 
     @ViewBuilder private var planSection: some View {

@@ -132,8 +132,17 @@ final class PromoStudioStore {
     func post(_ id: String) -> PromoStudioPost? { state?.posts.first { $0.id == id } }
     func posts(for projectId: String) -> [PromoStudioPost] { state?.posts.filter { $0.projectId == projectId } ?? [] }
     func account(_ id: String?) -> PromoStudioAccount? { id.flatMap { id in state?.accounts.first { $0.userId == id } } }
-    /// The account a post goes to: its own, else its project's
-    func account(for post: PromoStudioPost) -> PromoStudioAccount? { account(post.accountId) ?? account(project(post.projectId)?.accountId) }
+    /// Promo Studio 1.7.1+ says where each post goes and can post to YouTube
+    var canYouTube: Bool { state?.settings.canYouTube == true }
+    /// The account a post goes to: as the Mac says, or on an older Mac its own, else its project's
+    func account(for post: PromoStudioPost) -> PromoStudioAccount? {
+        canYouTube ? account(post.instagramAccountId) : account(post.accountId) ?? account(project(post.projectId)?.accountId)
+    }
+    func channel(_ id: String?) -> PromoStudioChannel? { id.flatMap { id in state?.channels?.first { $0.id == id } } }
+    /// The YouTube channel a post's video goes to (nil: not to YouTube)
+    func youtubeChannel(for post: PromoStudioPost) -> PromoStudioChannel? { canYouTube ? channel(post.youtubeChannel) : nil }
+    /// Whether a new video would go to YouTube: the Mac has a default channel
+    var defaultChannel: PromoStudioChannel? { canYouTube ? channel(state?.settings.youtubeDefaultChannel) : nil }
     func job(_ id: String) -> PromoStudioJob? { jobs[id] }
 
     // MARK: Requests

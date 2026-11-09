@@ -6,6 +6,13 @@ All notable changes to Remote Code are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.8.1] — 2026-11-10
+
+### Added
+- iOS build 29: the Promo Studio tab shares to YouTube too (with Promo Studio 1.7.1 on the Mac).
+  Choose a post's YouTube channel or keep it off YouTube or Instagram, edit or have Claude write
+  the YouTube title, post to YouTube only, and see the video's status, link, views, likes and comments.
+
 ## [1.8.0] — 2026-11-07
 
 ### Added

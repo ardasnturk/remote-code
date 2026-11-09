@@ -3,3 +3,4 @@ Extensions, with Remote Code 1.8 on your Mac:
 • MRRadar tab: subscription analytics, MRR forecasts and alerts for your RevenueCat apps
 • FunnelRadar tab: funnel leaks, retention and active users for your Mixpanel projects
 • Their alerts reach your phone, and tapping one opens that project
+• Promo Studio tab: share videos to YouTube as Shorts too, with a title Claude writes (needs Promo Studio 1.7.1)

@@ -521,11 +521,14 @@ struct PromoStudioShareSection: View {
                 Divider()
             }
             let account = store.account(for: post)
-            if post.status == .published, let account {
-                Label {
-                    Text(verbatim: "@\(account.username)")
-                } icon: {
-                    Image(systemName: "camera.circle")
+            let channel = store.youtubeChannel(for: post)
+            if post.status == .published {
+                if let account {
+                    Label {
+                        Text(verbatim: "@\(account.username)")
+                    } icon: {
+                        Image(systemName: "camera.circle")
+                    }
                 }
             } else {
                 let projectAccount = store.account(store.project(post.projectId)?.accountId)
@@ -539,21 +542,32 @@ struct PromoStudioShareSection: View {
                         Text("None").tag("")
                     }
                     ForEach(store.state?.accounts ?? []) { Text(verbatim: "@\($0.username)").tag($0.userId) }
+                    // "-" keeps it off Instagram (Promo Studio 1.7.1+)
+                    if store.canYouTube, !post.isImage { Text("Don’t share to Instagram").tag("-") }
                 } label: {
                     Label("Instagram account", systemImage: "camera.circle")
                 }
                 .disabled(post.status == .scheduled || post.status == .publishing)
-                if account == nil {
+                if account == nil, channel == nil {
                     (post.isImage ? Text("Choose an account to post, or save the image and post it yourself.") : Text("Choose an account to post, or save the video and post it yourself."))
                         .foregroundStyle(.secondary).font(.footnote)
                 }
             }
-            let canShare = canPost && account != nil && post.status != .published && store.job(post.id) == nil
+            if store.canYouTube, !post.isImage {
+                Divider()
+                PromoStudioYouTubeSection(store: store, post: post, onError: onError)
+                Divider()
+            }
+            let canShare = canPost && (account != nil || channel != nil) && post.status != .published && store.job(post.id) == nil
             Button {
                 confirmPublish = true
             } label: {
                 Label {
-                    Text("Post as \(Self.label(post, story: post.isStory)) Now")
+                    if account == nil, channel != nil {
+                        Text("Post to YouTube Now")
+                    } else {
+                        Text("Post as \(Self.label(post, story: post.isStory)) Now")
+                    }
                 } icon: {
                     Image(systemName: "paperplane.fill")
                 }
@@ -561,7 +575,7 @@ struct PromoStudioShareSection: View {
             }
             .buttonStyle(.promoStudioPrimary)
             .disabled(!canShare)
-            .confirmationDialog(post.isImage ? Text("Post this image to Instagram now?") : Text("Post this video to Instagram now?"), isPresented: $confirmPublish, titleVisibility: .visible) {
+            .confirmationDialog(confirmTitle(instagram: account != nil, youtube: channel != nil), isPresented: $confirmPublish, titleVisibility: .visible) {
                 Button("Post Now") { run("publish", ["postId": post.id, "placement": post.isStory ? "story" : "feed"]) }
             }
 
@@ -579,8 +593,12 @@ struct PromoStudioShareSection: View {
                 Label(at.formatted(date: .complete, time: .shortened), systemImage: "calendar.badge.clock").font(.footnote)
             }
             Text("Scheduled posts go out while Promo Studio is running on your Mac.").font(.caption).foregroundStyle(.secondary)
+            if channel != nil, post.youtube == nil {
+                Text("On YouTube, the video goes up when you schedule it and YouTube publishes it at that time itself, even if the Mac is off.")
+                    .font(.caption).foregroundStyle(.secondary)
+            }
 
-            if post.status == .published {
+            if post.status == .published, post.permalink != nil || post.metrics != nil {
                 Divider()
                 if let link = post.permalink, let url = URL(string: link) {
                     Link("Open on Instagram", destination: url)
@@ -594,6 +612,100 @@ struct PromoStudioShareSection: View {
                 Button("Refresh Statistics") { run("refreshMetrics", [:]) }.buttonStyle(.bordered)
             }
         }
+    }
+
+    private func metric(_ title: Text, _ value: Int?) -> some View {
+        VStack(alignment: .leading) {
+            Text(value.map { $0.formatted() } ?? "–").font(.headline.monospacedDigit())
+            title.font(.caption).foregroundStyle(.secondary)
+        }
+    }
+
+    private func confirmTitle(instagram: Bool, youtube: Bool) -> Text {
+        if post.isImage { return Text("Post this image to Instagram now?") }
+        if instagram, youtube { return Text("Post this video to Instagram and YouTube now?") }
+        return youtube ? Text("Post this video to YouTube now?") : Text("Post this video to Instagram now?")
+    }
+
+    private func run(_ action: String, _ body: [String: Any]) {
+        Task {
+            do { try await store.action(action, body) } catch { onError(error.localizedDescription) }
+        }
+    }
+}
+
+/// Whether the video also goes to YouTube as a Short, its title there, and the video once it is there (Promo Studio 1.7.1+)
+struct PromoStudioYouTubeSection: View {
+    let store: PromoStudioStore
+    let post: PromoStudioPost
+    var onError: (String) -> Void
+    @State private var title = ""
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if let upload = post.youtube {
+                Label {
+                    Text(verbatim: store.channel(upload.channelId)?.title ?? "YouTube")
+                } icon: {
+                    Image(systemName: "play.rectangle")
+                }
+                if upload.locked == true {
+                    Label("YouTube locked this video as private because the Google Cloud project on your Mac hasn’t passed YouTube’s API audit. It can’t be made public; after the audit, upload it again.", systemImage: "lock.fill")
+                        .font(.footnote).foregroundStyle(.orange)
+                    Button("Upload Again") { run("forgetYouTubeUpload", ["postId": post.id]) }
+                        .buttonStyle(.bordered).controlSize(.small)
+                        .disabled(store.job(post.id) != nil)
+                } else if upload.isLive {
+                    Label("Published on YouTube", systemImage: "checkmark.circle.fill").font(.footnote).foregroundStyle(.green)
+                } else if let at = upload.publishAt {
+                    Label("Waits on YouTube as private until \(at.formatted(date: .abbreviated, time: .shortened)).", systemImage: "calendar.badge.clock")
+                        .font(.footnote)
+                } else {
+                    Label("Uploaded to YouTube as private.", systemImage: "eye.slash").font(.footnote)
+                }
+                if let url = upload.watchURL { Link("Open on YouTube", destination: url) }
+                if upload.isLive, let m = upload.metrics {
+                    Grid(alignment: .leading, horizontalSpacing: 20) {
+                        GridRow { metric(Text("Views"), m.views); metric(Text("Likes"), m.likes); metric(Text("Comments"), m.comments) }
+                    }
+                }
+            } else if (store.state?.channels ?? []).isEmpty {
+                Label("No YouTube channel is connected. Connect one in Promo Studio’s settings on the Mac to share videos there as Shorts.", systemImage: "play.rectangle")
+                    .font(.footnote).foregroundStyle(.secondary)
+            } else {
+                let fallback = store.defaultChannel
+                Picker(selection: Binding(
+                    get: { post.youtubeChannelId ?? (fallback == nil ? "" : "default") },
+                    set: { run("updatePost", ["postId": post.id, "youtubeChannelId": $0 == "default" ? NSNull() : $0]) }
+                )) {
+                    if let fallback { Text("Default channel (\(fallback.title))").tag("default") }
+                    Text("Don’t share to YouTube").tag("")
+                    ForEach(store.state?.channels ?? []) { Text(verbatim: $0.title).tag($0.id) }
+                } label: {
+                    Label("YouTube", systemImage: "play.rectangle")
+                }
+                .disabled(post.status == .scheduled || post.status == .publishing)
+                if store.youtubeChannel(for: post) != nil {
+                    TextField(post.title, text: $title, axis: .vertical)
+                        .textFieldStyle(.roundedBorder)
+                    HStack {
+                        let count = title.isEmpty ? post.title.count : title.count
+                        Text(verbatim: "\(count)/100").font(.caption.monospacedDigit()).foregroundStyle(count > 100 ? .red : .secondary)
+                        Spacer()
+                        Button("Write with Claude") { run("writeYouTubeTitle", ["postId": post.id]) }
+                            .buttonStyle(.bordered).controlSize(.small)
+                            .disabled(store.job(post.id) != nil)
+                        Button("Save") { run("updatePost", ["postId": post.id, "youtubeTitle": title]) }
+                            .buttonStyle(.bordered).controlSize(.small)
+                            .disabled(title == (post.youtubeTitle ?? ""))
+                    }
+                    Text("It goes up as a Short; the caption and hashtags become its description.")
+                        .font(.footnote).foregroundStyle(.secondary)
+                }
+            }
+        }
+        .onAppear { title = post.youtubeTitle ?? "" }
+        .onChange(of: post.youtubeTitle) { title = post.youtubeTitle ?? "" }
     }
 
     private func metric(_ title: Text, _ value: Int?) -> some View {

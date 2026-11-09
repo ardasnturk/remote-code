@@ -10615,6 +10615,64 @@
         }
       }
     },
+    "Default channel (%@)": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Standardkanal (%@)"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canal predeterminado (%@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaîne par défaut (%@)"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canale predefinito (%@)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトのチャンネル（%@）"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기본 채널(%@)"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Canal padrão (%@)"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Varsayılan kanal (%@)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "默认频道（%@）"
+          }
+        }
+      }
+    },
     "Default model": {
       "localizations": {
         "de": {
@@ -11539,6 +11597,122 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ 内完成"
+          }
+        }
+      }
+    },
+    "Don’t share to Instagram": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht auf Instagram teilen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No compartir en Instagram"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne pas partager sur Instagram"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non condividere su Instagram"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instagram に投稿しない"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instagram에 공유 안 함"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não compartilhar no Instagram"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Instagram'da paylaşma"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不分享到 Instagram"
+          }
+        }
+      }
+    },
+    "Don’t share to YouTube": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht auf YouTube teilen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No compartir en YouTube"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne pas partager sur YouTube"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non condividere su YouTube"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube に投稿しない"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube에 공유 안 함"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não compartilhar no YouTube"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube'da paylaşma"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不分享到 YouTube"
           }
         }
       }
@@ -16241,6 +16415,64 @@
         }
       }
     },
+    "It goes up as a Short; the caption and hashtags become its description.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es wird als Short hochgeladen; Bildunterschrift und Hashtags werden zur Beschreibung."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se sube como Short; el texto y los hashtags pasan a ser su descripción."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elle est mise en ligne comme Short ; la légende et les hashtags en deviennent la description."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Viene caricato come Short; didascalia e hashtag diventano la sua descrizione."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ショートとしてアップロードされ、キャプションとハッシュタグが説明文になります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shorts로 업로드되며 캡션과 해시태그가 설명이 됩니다."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ele sobe como Short; a legenda e as hashtags viram a descrição."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Short olarak yüklenir; açıklama metni ve hashtag'ler videonun açıklaması olur."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "以 Shorts 形式上传；文案和话题标签会成为视频说明。"
+          }
+        }
+      }
+    },
     "It matches the code in the pairing window on your Mac.": {
       "localizations": {
         "de": {
@@ -20649,6 +20881,64 @@
         }
       }
     },
+    "No YouTube channel is connected. Connect one in Promo Studio’s settings on the Mac to share videos there as Shorts.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein YouTube-Kanal verbunden. Verbinde einen in den Einstellungen von Promo Studio auf dem Mac, um Videos dort als Shorts zu teilen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hay ningún canal de YouTube conectado. Conecta uno en los ajustes de Promo Studio en el Mac para compartir allí los vídeos como Shorts."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune chaîne YouTube n’est connectée. Connectez-en une dans les réglages de Promo Studio sur le Mac pour y partager les vidéos en Shorts."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun canale YouTube collegato. Collegane uno nelle impostazioni di Promo Studio sul Mac per condividere lì i video come Shorts."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube チャンネルが接続されていません。動画をショートとして投稿するには、Mac の Promo Studio の設定でチャンネルを接続してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "연결된 YouTube 채널이 없습니다. 동영상을 Shorts로 공유하려면 Mac의 Promo Studio 설정에서 채널을 연결하세요."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum canal do YouTube está conectado. Conecte um nos ajustes do Promo Studio no Mac para compartilhar vídeos lá como Shorts."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bağlı YouTube kanalı yok. Videoları orada Shorts olarak paylaşmak için Mac'teki Promo Studio ayarlarından bir kanal bağlayın."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未连接 YouTube 频道。请在 Mac 上的 Promo Studio 设置中连接频道，以 Shorts 形式分享视频。"
+          }
+        }
+      }
+    },
     "No answer": {
       "localizations": {
         "de": {
@@ -22389,6 +22679,64 @@
         }
       }
     },
+    "On YouTube, the video goes up when you schedule it and YouTube publishes it at that time itself, even if the Mac is off.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf YouTube wird das Video beim Planen hochgeladen, und YouTube veröffentlicht es zu dieser Zeit selbst, auch wenn der Mac aus ist."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En YouTube, el vídeo se sube al programarlo y YouTube lo publica a esa hora por sí mismo, aunque el Mac esté apagado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur YouTube, la vidéo est mise en ligne dès que vous la programmez et YouTube la publie lui-même à cette heure, même si le Mac est éteint."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Su YouTube il video viene caricato quando lo programmi e YouTube lo pubblica da sé a quell’ora, anche a Mac spento."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube では予約した時点で動画がアップロードされ、Mac の電源が切れていても、その時刻に YouTube が自動で公開します。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube에서는 예약하는 즉시 동영상이 업로드되고, Mac이 꺼져 있어도 그 시간에 YouTube가 직접 게시합니다."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No YouTube, o vídeo é enviado quando você o agenda e o próprio YouTube o publica nesse horário, mesmo com o Mac desligado."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube'da video, zamanladığınız anda yüklenir ve Mac kapalı olsa bile YouTube o saatte kendisi yayınlar."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 YouTube 上，安排时间后视频会立即上传，即使 Mac 已关机，YouTube 也会在该时间自动发布。"
+          }
+        }
+      }
+    },
     "On the Mac, click the >_ icon, choose “Pair iPhone or iPad…”, then tap the button below and scan the code.": {
       "localizations": {
         "de": {
@@ -23023,6 +23371,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 Instagram 中打开"
+          }
+        }
+      }
+    },
+    "Open on YouTube": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf YouTube öffnen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir en YouTube"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir sur YouTube"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri su YouTube"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube で開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube에서 열기"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abrir no YouTube"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube'da Aç"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 YouTube 上打开"
           }
         }
       }
@@ -25347,6 +25753,64 @@
         }
       }
     },
+    "Post this video to Instagram and YouTube now?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Video jetzt auf Instagram und YouTube posten?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Publicar este vídeo en Instagram y YouTube ahora?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publier cette vidéo sur Instagram et YouTube maintenant ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pubblicare ora questo video su Instagram e YouTube?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この動画を今すぐ Instagram と YouTube に投稿しますか？"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 동영상을 지금 Instagram과 YouTube에 게시할까요?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publicar este vídeo no Instagram e no YouTube agora?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu video şimdi Instagram'da ve YouTube'da paylaşılsın mı?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现在将此视频发布到 Instagram 和 YouTube？"
+          }
+        }
+      }
+    },
     "Post this video to Instagram now?": {
       "localizations": {
         "de": {
@@ -25401,6 +25865,122 @@
           "stringUnit": {
             "state": "translated",
             "value": "立即将此视频发布到 Instagram？"
+          }
+        }
+      }
+    },
+    "Post this video to YouTube now?": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses Video jetzt auf YouTube posten?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Publicar este vídeo en YouTube ahora?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publier cette vidéo sur YouTube maintenant ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pubblicare ora questo video su YouTube?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この動画を今すぐ YouTube に投稿しますか？"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 동영상을 지금 YouTube에 게시할까요?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publicar este vídeo no YouTube agora?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu video şimdi YouTube'da paylaşılsın mı?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现在将此视频发布到 YouTube？"
+          }
+        }
+      }
+    },
+    "Post to YouTube Now": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jetzt auf YouTube posten"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publicar en YouTube ahora"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publier sur YouTube maintenant"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pubblica su YouTube ora"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "今すぐ YouTube に投稿"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지금 YouTube에 게시"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publicar no YouTube agora"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Şimdi YouTube'da Paylaş"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即发布到 YouTube"
           }
         }
       }
@@ -26445,6 +27025,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "已发布"
+          }
+        }
+      }
+    },
+    "Published on YouTube": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Auf YouTube veröffentlicht"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publicado en YouTube"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publiée sur YouTube"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pubblicato su YouTube"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube に公開済み"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube에 게시됨"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Publicado no YouTube"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube'da yayınlandı"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已发布到 YouTube"
           }
         }
       }
@@ -37759,6 +38397,122 @@
         }
       }
     },
+    "Upload Again": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut hochladen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subir de nuevo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remettre en ligne"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carica di nuovo"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度アップロード"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 업로드"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar de novo"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeniden Yükle"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新上传"
+          }
+        }
+      }
+    },
+    "Uploaded to YouTube as private.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als privat auf YouTube hochgeladen."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Subido a YouTube como privado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mise en ligne sur YouTube en privé."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caricato su YouTube come privato."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube に非公開でアップロードされました。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube에 비공개로 업로드되었습니다."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviado ao YouTube como privado."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube'a gizli olarak yüklendi."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已以私享状态上传到 YouTube。"
+          }
+        }
+      }
+    },
     "Use Tailscale": {
       "localizations": {
         "de": {
@@ -38625,6 +39379,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "正在等待你的批准"
+          }
+        }
+      }
+    },
+    "Waits on YouTube as private until %@.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wartet auf YouTube bis %@ als privat."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Espera en YouTube como privado hasta el %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attend en privé sur YouTube jusqu’au %@."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attende su YouTube come privato fino al %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ まで YouTube で非公開のまま待機中。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@까지 YouTube에서 비공개로 대기 중입니다."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguarda no YouTube como privado até %@."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube'da %@ tarihine kadar gizli bekliyor."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 YouTube 上以私享状态等待至 %@。"
           }
         }
       }
@@ -39499,6 +40311,64 @@
         }
       }
     },
+    "Write with Claude": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit Claude schreiben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escribir con Claude"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écrire avec Claude"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scrivi con Claude"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude で書く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude로 쓰기"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escrever com o Claude"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude ile Yaz"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 Claude 撰写"
+          }
+        }
+      }
+    },
     "Xcode leftovers": {
       "localizations": {
         "de": {
@@ -39727,6 +40597,122 @@
           "stringUnit": {
             "state": "translated",
             "value": "你：%@"
+          }
+        }
+      }
+    },
+    "YouTube": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube"
+          }
+        }
+      }
+    },
+    "YouTube locked this video as private because the Google Cloud project on your Mac hasn’t passed YouTube’s API audit. It can’t be made public; after the audit, upload it again.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube hat dieses Video als privat gesperrt, weil das Google-Cloud-Projekt auf deinem Mac die API-Prüfung von YouTube nicht bestanden hat. Es kann nicht öffentlich werden; lade es nach der Prüfung erneut hoch."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube bloqueó este vídeo como privado porque el proyecto de Google Cloud de tu Mac no ha pasado la auditoría de la API de YouTube. No puede hacerse público; tras la auditoría, súbelo de nuevo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube a verrouillé cette vidéo en privé, car le projet Google Cloud de votre Mac n’a pas passé l’audit de l’API YouTube. Elle ne peut pas devenir publique ; après l’audit, remettez-la en ligne."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "YouTube ha bloccato questo video come privato perché il progetto Google Cloud sul tuo Mac non ha superato la verifica dell’API di YouTube. Non può diventare pubblico; dopo la verifica caricalo di nuovo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac の Google Cloud プロジェクトが YouTube の API 審査に通っていないため、YouTube はこの動画を非公開でロックしました。公開はできません。審査後にもう一度アップロードしてください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac의 Google Cloud 프로젝트가 YouTube API 감사를 통과하지 않아 YouTube가 이 동영상을 비공개로 잠갔습니다. 공개할 수 없으며, 감사가 끝나면 다시 업로드하세요."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O YouTube bloqueou este vídeo como privado porque o projeto do Google Cloud no seu Mac não passou na auditoria da API do YouTube. Ele não pode ficar público; depois da auditoria, envie-o de novo."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac'teki Google Cloud projesi YouTube'un API denetiminden geçmediği için YouTube bu videoyu gizli olarak kilitledi. Herkese açılamaz; denetimden sonra yeniden yükleyin."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "由于 Mac 上的 Google Cloud 项目未通过 YouTube API 审核，YouTube 已将此视频锁定为私享。它无法公开；审核通过后请重新上传。"
           }
         }
       }

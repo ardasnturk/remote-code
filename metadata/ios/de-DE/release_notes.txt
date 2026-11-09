@@ -3,3 +3,4 @@ Erweiterungen, mit Remote Code 1.8 auf dem Mac:
 • MRRadar-Tab: Abo-Analysen, MRR-Prognosen und Hinweise für deine RevenueCat-Apps
 • FunnelRadar-Tab: Funnel-Lecks, Bindung und aktive Nutzer für deine Mixpanel-Projekte
 • Hinweise erreichen dein iPhone, ein Tipp öffnet das Projekt
+• Promo-Studio-Tab: Videos auch als YouTube Shorts teilen, mit einem Titel von Claude (braucht Promo Studio 1.7.1)

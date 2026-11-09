@@ -3,3 +3,4 @@ Mac'te Remote Code 1.8 ile eklentiler:
 • MRRadar sekmesi: RevenueCat uygulamalarınız için abonelik analizi, MRR tahmini ve uyarılar
 • FunnelRadar sekmesi: Mixpanel projeleriniz için huni kayıpları, elde tutma ve aktif kullanıcılar
 • Uyarılar telefonunuza gelir, dokununca ilgili proje açılır
+• Promo Studio sekmesi: videoları Claude'un yazdığı bir başlıkla YouTube'a Shorts olarak da paylaşın (Promo Studio 1.7.1 gerekir)
