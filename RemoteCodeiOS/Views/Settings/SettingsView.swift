@@ -65,7 +65,8 @@ struct SettingsView: View {
                             .accessibilityIdentifier("extensionsLink")
                         }
                     }
-                    if connection.vitrin.isOffered {
+                    // Macs before Remote Code 1.8 have no Extensions list; Vitrin is installed from here on them.
+                    if connection.vitrin.isOffered, !connection.extensions.isOffered {
                         VitrinPluginSection(store: connection.vitrin)
                     }
                 }

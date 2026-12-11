@@ -12,7 +12,13 @@ All notable changes to Remote Code are recorded here. The format follows
 - **Remote Display:** a new extension that shows your Mac's windows on your iPhone and iPad and
   lets you use them by touch, trackpad and keyboard. Install it from Settings → Extensions; the
   phone gets a Display tab, paired through Remote Code's encrypted connection with no QR code.
-  Remote Code opens the Remote Display app on the Mac when the tab needs it.
+  Remote Code opens the Remote Display app on the Mac when the tab needs it. The tab shows single
+  windows or the whole screen, goes full screen when you turn an iPhone on its side, and zooms
+  with a pinch.
+
+### Fixed
+- iPhone settings no longer list Extensions twice: Vitrin's old section only shows for Macs that
+  have no Extensions list.
 
 ## [1.8.1] — 2026-11-10
 

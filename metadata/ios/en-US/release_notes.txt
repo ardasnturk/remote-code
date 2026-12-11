@@ -1,5 +1,6 @@
 Remote Display, with Remote Code 1.9 on your Mac:
-• A Display tab shows your Mac's windows: pick one and it fills your screen
+• A Display tab shows your Mac's windows or its whole screen: pick one and it fills your screen
+• Turn your iPhone on its side for full screen; pinch to zoom
 • Tap, scroll, drag and type, with touch, trackpad or keyboard, and switch windows with ⌘1–⌘9
 • The clipboard works both ways
 • Pairs through Remote Code, with no QR code; the picture comes straight from your Mac, end-to-end encrypted
