@@ -351,6 +351,10 @@
   "de": "Jedes Mal fragen",
   "tr": "Her seferinde sor"
  },
+ "Ask the Mac for Permission": {
+  "de": "Mac um Erlaubnis bitten",
+  "tr": "Mac'ten İzin İste"
+ },
  "At home, Remote Code talks to your Mac over Wi-Fi. To reach it from anywhere, both devices join your private Tailscale network.": {
   "de": "Zu Hause spricht Remote Code über WLAN mit deinem Mac. Um ihn überall zu erreichen, treten beide Geräte deinem privaten Tailscale-Netzwerk bei.",
   "tr": "Evde Remote Code, Mac'inizle Wi-Fi üzerinden konuşur. Her yerden erişmek için iki cihaz da özel Tailscale ağınıza katılır."
@@ -790,6 +794,10 @@
  "Developer package caches": {
   "de": "Paket-Caches für Entwickler",
   "tr": "Geliştirici paket önbellekleri"
+ },
+ "Display": {
+  "de": "Display",
+  "tr": "Ekran"
  },
  "Done": {
   "de": "Fertig",
@@ -1619,6 +1627,10 @@
   "de": "Öffne im Remote-Code-Menü → Tailscale → „Automatisch mit Claude einrichten“. Claude installiert und prüft Tailscale für dich; du meldest dich nur an.",
   "tr": "Remote Code menüsünde Tailscale → “Claude ile otomatik kur”u seçin. Claude, Tailscale'i sizin için kurar ve kontrol eder; siz yalnızca giriş yaparsınız."
  },
+ "Opening Remote Display on your Mac…": {
+  "de": "Remote Display wird auf deinem Mac geöffnet …",
+  "tr": "Mac'inizde Remote Display açılıyor…"
+ },
  "Optional direction, e.g. funnier, start with a question": {
   "de": "Optionale Richtung, z. B. lustiger, mit einer Frage beginnen",
   "tr": "İsteğe bağlı yönlendirme, ör. daha esprili, soruyla başla"
@@ -1658,6 +1670,10 @@
  "Pairing failed": {
   "de": "Kopplung fehlgeschlagen",
   "tr": "Eşleştirme başarısız"
+ },
+ "Pairing with Remote Display…": {
+  "de": "Mit Remote Display koppeln …",
+  "tr": "Remote Display ile eşleştiriliyor…"
  },
  "Paste": {
   "de": "Einfügen",
@@ -1978,6 +1994,10 @@
  "Remote Code works with Claude Code. It is an independent open-source project and is not affiliated with Anthropic. Remote Code collects no data.": {
   "de": "Remote Code funktioniert mit Claude Code. Es ist ein unabhängiges Open-Source-Projekt und steht in keiner Verbindung zu Anthropic. Remote Code sammelt keine Daten.",
   "tr": "Remote Code, Claude Code ile çalışır. Bağımsız, açık kaynaklı bir projedir ve Anthropic ile bağlantılı değildir. Remote Code hiçbir veri toplamaz."
+ },
+ "Remote Display isn't answering": {
+  "de": "Remote Display antwortet nicht",
+  "tr": "Remote Display yanıt vermiyor"
  },
  "Remove": {
   "de": "Entfernen",
@@ -2842,6 +2862,10 @@
  "Your Mac needs attention": {
   "de": "Dein Mac braucht Aufmerksamkeit",
   "tr": "Mac'iniz ilgi bekliyor"
+ },
+ "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.": {
+  "de": "Die Fenster deines Macs auf iPhone und iPad, per Touch, Trackpad und Tastatur.",
+  "tr": "Mac'inizin pencereleri iPhone ve iPad'inizde; dokunarak, trackpad ve klavyeyle."
  },
  "Your coding agents run on your Mac. Remote Code lets you talk to them, follow every step and approve changes from your iPhone or iPad.": {
   "de": "Deine Coding-Agenten laufen auf deinem Mac. Mit Remote Code sprichst du von deinem iPhone oder iPad aus mit ihnen, verfolgst jeden Schritt und bestätigst Änderungen.",

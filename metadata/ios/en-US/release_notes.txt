@@ -1,6 +1,6 @@
-Extensions, with Remote Code 1.8 on your Mac:
-• Settings → Extensions lists your tools: install them on your Mac, update them, or switch them off
-• MRRadar tab: subscription analytics, MRR forecasts and alerts for your RevenueCat apps
-• FunnelRadar tab: funnel leaks, retention and active users for your Mixpanel projects
-• Their alerts reach your phone, and tapping one opens that project
-• Promo Studio tab: share videos to YouTube as Shorts too, with a title Claude writes (needs Promo Studio 1.7.1)
+Remote Display, with Remote Code 1.9 on your Mac:
+• A Display tab shows your Mac's windows: pick one and it fills your screen
+• Tap, scroll, drag and type, with touch, trackpad or keyboard, and switch windows with ⌘1–⌘9
+• The clipboard works both ways
+• Pairs through Remote Code, with no QR code; the picture comes straight from your Mac, end-to-end encrypted
+• Install Remote Display from Settings → Extensions

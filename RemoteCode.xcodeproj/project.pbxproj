@@ -52,6 +52,7 @@
 		37452016A8C2B09BFD1816C0 /* RemoteCodeMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF1B93FB8CEE2872E432FDF3 /* RemoteCodeMacApp.swift */; };
 		3AD72DB56F38719C72328025 /* AscActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB84144F7927170DE5ECBF88 /* AscActions.swift */; };
 		3B7E4CE8AF1FF7A46C057193 /* QRCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4256D951C6206245360AB2C7 /* QRCode.swift */; };
+		3C14F36B5D99409DBD3EB1AE /* RemoteDisplayClient in Frameworks */ = {isa = PBXBuildFile; productRef = F6DAE6E264E8EDAE80C7B797 /* RemoteDisplayClient */; };
 		3C5188A66154E2C1785EEA7B /* AppleAdsKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77C71D45D0BA7E2ED1544EA7 /* AppleAdsKey.swift */; };
 		3D6E0F1BB1B17CAAEC200D61 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 4218AFF9992AC45A7670C23E /* InfoPlist.xcstrings */; };
 		4052F87AAA17634E537ACEFF /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6C4744BBCAEC6707B89296D6 /* Localizable.xcstrings */; };
@@ -92,6 +93,7 @@
 		731234AA773E0887FD48B1DB /* AppIcons.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F96B4A2FDE9E103F2B5759F /* AppIcons.swift */; };
 		735C4BAE7539C1CB19580040 /* MacConnection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1CFCC7AD6E7134746DB99686 /* MacConnection.swift */; };
 		760F0771466F64D213501526 /* VitrinJSON.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8A9462D8C3DB5D8A1309FEA /* VitrinJSON.swift */; };
+		7617B0A249463C493C1DCC7D /* RemoteDisplayKit in Frameworks */ = {isa = PBXBuildFile; productRef = 5A31E5B18922C4DFC3653226 /* RemoteDisplayKit */; };
 		785C1AD71096905D58AFD480 /* MarkdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FAF489AF487F8122D502421 /* MarkdownView.swift */; };
 		7AE8F632E301CD8547C444D2 /* TailscaleAssistantView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AED2EEFD0FC58B7C8B55B4 /* TailscaleAssistantView.swift */; };
 		7E0E759C39951392817C03FB /* ActivityView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AC6F051BC1922F9AF3C8B53 /* ActivityView.swift */; };
@@ -131,6 +133,7 @@
 		B327D2E52B694DA9A06A2B1F /* AscCommandShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFB5BF9CDB0C7C316D901AEF /* AscCommandShelf.swift */; };
 		B36443D1DECC834144A300C3 /* ASCApps.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22290016BBBE299ACC84E747 /* ASCApps.swift */; };
 		B41C8FAA53046C472875BEE3 /* MenuContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15A0E6A65A9E89382EB5D4E0 /* MenuContentView.swift */; };
+		B4E214773480D4F1F036612B /* DisplayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA5FFF3D4D0720804BF44DE /* DisplayStore.swift */; };
 		B5BC4F7587CDE42B15F67358 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A5542D4AB826868B0B96AB /* ReviewView.swift */; };
 		BE45A228C9F446C04F78BD7C /* RemoteCodeHost in Frameworks */ = {isa = PBXBuildFile; productRef = 867556BE89FFC0C38CB1DEAF /* RemoteCodeHost */; };
 		C455C3615E72AECFE7DF2852 /* InsightsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A189C166B13FF5725B74C867 /* InsightsViews.swift */; };
@@ -234,6 +237,7 @@
 		2C40E8667E7BA19D900EF96E /* RadarStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RadarStore.swift; sourceTree = "<group>"; };
 		2C7072C7B50376C0DD4521A4 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
 		2D93F3E0761B6D73D682DE3D /* ScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenshotTests.swift; sourceTree = "<group>"; };
+		2EA5FFF3D4D0720804BF44DE /* DisplayStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayStore.swift; sourceTree = "<group>"; };
 		2EB8E02F6E00E8159A4A4E08 /* ClaudePanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClaudePanel.swift; sourceTree = "<group>"; };
 		2ED1B2D02BDF01153CB392BE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		2FAB65C028934BE4D789618B /* ASCCredentials.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ASCCredentials.swift; sourceTree = "<group>"; };
@@ -369,6 +373,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				AC000408325ABC64FDA93FA1 /* RemoteCodeKit in Frameworks */,
+				7617B0A249463C493C1DCC7D /* RemoteDisplayKit in Frameworks */,
+				3C14F36B5D99409DBD3EB1AE /* RemoteDisplayClient in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -626,6 +632,14 @@
 			path = Insights;
 			sourceTree = "<group>";
 		};
+		813110165534DB385614D7E4 /* RemoteDisplay */ = {
+			isa = PBXGroup;
+			children = (
+				2EA5FFF3D4D0720804BF44DE /* DisplayStore.swift */,
+			);
+			path = RemoteDisplay;
+			sourceTree = "<group>";
+		};
 		8895582523682DC62C909EA3 /* RemoteCodeMac */ = {
 			isa = PBXGroup;
 			children = (
@@ -781,6 +795,7 @@
 				46C95ABFBC38839C1C5845A2 /* FunnelRadar */,
 				B6CBB4A9108C36812E78CDE6 /* Model */,
 				F2176CF4AA08E876967CF2B0 /* MRRadar */,
+				813110165534DB385614D7E4 /* RemoteDisplay */,
 				F4A78FE48C2201337528EBAA /* Resources */,
 				3DAAAF2F11E516B884EB52EB /* Support */,
 				C31391C62E825AE67D02DF7A /* Views */,
@@ -905,6 +920,8 @@
 			name = RemoteCodeiOS;
 			packageProductDependencies = (
 				A0D81C8F10B7E035DA3A19B3 /* RemoteCodeKit */,
+				5A31E5B18922C4DFC3653226 /* RemoteDisplayKit */,
+				F6DAE6E264E8EDAE80C7B797 /* RemoteDisplayClient */,
 			);
 			productName = RemoteCodeiOS;
 			productReference = E84C3C562274E220856E2916 /* RemoteCodeiOS.app */;
@@ -972,6 +989,7 @@
 			mainGroup = 616295122E4D26B115C36B5E;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
+				7B06B1CE6E766537046383C4 /* XCRemoteSwiftPackageReference "remote-display" */,
 				95942100B077AB150F2F2FC5 /* XCLocalSwiftPackageReference "RemoteCodeKit" */,
 			);
 			preferredProjectObjectVersion = 77;
@@ -1106,6 +1124,7 @@
 				A5D9BA72594112E6872BC0E8 /* ComposerView.swift in Sources */,
 				0493074DECB78A3DE2E3353F /* DesignSystem.swift in Sources */,
 				23A6B30F518E34162AB6F283 /* DesignView.swift in Sources */,
+				B4E214773480D4F1F036612B /* DisplayStore.swift in Sources */,
 				E07105CAE4629F507B94FA97 /* ExtensionsStore.swift in Sources */,
 				3569CF79652DCE9A4AB42C98 /* ExtensionsView.swift in Sources */,
 				A10B7E9AABF9BB7D960F2E00 /* FlowView.swift in Sources */,
@@ -1366,7 +1385,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 29;
+				CURRENT_PROJECT_VERSION = 30;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 5JMD3VSD7N;
@@ -1390,7 +1409,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.8.1;
+				MARKETING_VERSION = 1.9.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1462,7 +1481,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 29;
+				CURRENT_PROJECT_VERSION = 30;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 5JMD3VSD7N;
@@ -1480,7 +1499,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.8.1;
+				MARKETING_VERSION = 1.9.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1549,7 +1568,23 @@
 		};
 /* End XCLocalSwiftPackageReference section */
 
+/* Begin XCRemoteSwiftPackageReference section */
+		7B06B1CE6E766537046383C4 /* XCRemoteSwiftPackageReference "remote-display" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ardasnturk/remote-display";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
 /* Begin XCSwiftPackageProductDependency section */
+		5A31E5B18922C4DFC3653226 /* RemoteDisplayKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7B06B1CE6E766537046383C4 /* XCRemoteSwiftPackageReference "remote-display" */;
+			productName = RemoteDisplayKit;
+		};
 		6F8D366FE2DAD04E0776E303 /* RemoteCodeKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = RemoteCodeKit;
@@ -1561,6 +1596,11 @@
 		A0D81C8F10B7E035DA3A19B3 /* RemoteCodeKit */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = RemoteCodeKit;
+		};
+		F6DAE6E264E8EDAE80C7B797 /* RemoteDisplayClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7B06B1CE6E766537046383C4 /* XCRemoteSwiftPackageReference "remote-display" */;
+			productName = RemoteDisplayClient;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

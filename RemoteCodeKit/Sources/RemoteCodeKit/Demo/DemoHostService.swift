@@ -43,6 +43,7 @@ public actor DemoHostService: HostService {
     private var demoExtensions = [
         ExtensionInfo(id: PluginID.mrradar, name: "MRRadar", website: "https://mrradar.ardasnturk.com", installed: true, version: "0.1.1", latestVersion: "0.1.1", enabled: true, installing: false),
         ExtensionInfo(id: PluginID.funnelradar, name: "FunnelRadar", website: "https://funnelradar.ardasnturk.com", installed: false, version: nil, latestVersion: "0.1.0", enabled: true, installing: false),
+        ExtensionInfo(id: PluginID.remoteDisplay, name: "Remote Display", website: "https://remote-display.ardasnturk.com", installed: false, version: nil, latestVersion: "0.1.0", enabled: true, installing: false),
         ExtensionInfo(id: PluginID.vitrin, name: "Vitrin", website: "https://vitrin.ardasnturk.com", installed: true, version: "2.4.0", latestVersion: "2.4.1", enabled: true, installing: false),
         ExtensionInfo(id: PluginID.promoStudio, name: "Promo Studio", website: "https://promo.ardasnturk.com", installed: true, version: "1.6.3", latestVersion: "1.6.3", enabled: false, installing: false),
     ]

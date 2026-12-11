@@ -46,6 +46,7 @@
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_pilothouse._tcp</string>
+		<string>_remotedisplay._tcp</string>
 	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>

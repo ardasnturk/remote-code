@@ -259,5 +259,5 @@ final class AppModel {
 
 /// Tabs of the root view when Promo Studio or Vitrin is available.
 enum RootTab: Hashable {
-    case chats, promoStudio, vitrin, mrradar, funnelradar
+    case chats, promoStudio, vitrin, mrradar, funnelradar, display
 }

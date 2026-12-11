@@ -54,6 +54,9 @@ EXTRA_KEYS = {
     "ios": [
         # Extension summaries, shown via LocalizedStringKey.
         "Subscription analytics, forecasts and alerts for your RevenueCat apps.", "Funnel leaks, retention and alerts for your Mixpanel projects.", "App Store listings, screenshots and App Store Connect.", "Short videos and posts, written and rendered with Claude Code.",
+        "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.",
+        # Tab titles.
+        "Display",
         # FunnelRadar's chart note, one of two by state.
         "%@, the busiest event until you pick one in Settings. Marked days are far from the 28 before them. Dashed: a straight line through the last 60 days, for 30 more. A trend, not a forecast.",
         "%@. Marked days are far from the 28 before them. Dashed: a straight line through the last 60 days, for 30 more. A trend, not a forecast.",
@@ -74,6 +77,7 @@ EXTRA_KEYS = {
     "mac": [
         # Extension summaries, shown via LocalizedStringKey.
         "Subscription analytics, forecasts and alerts for your RevenueCat apps.", "Funnel leaks, retention and alerts for your Mixpanel projects.", "App Store listings, screenshots and App Store Connect.", "Short videos and posts, written and rendered with Claude Code.",
+        "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.",
         # TailscaleSetup.manualSteps (RemoteCodeHost) shown via LocalizedStringKey.
         "Install Tailscale",
         "Download Tailscale for macOS from tailscale.com, or install it with Homebrew.",

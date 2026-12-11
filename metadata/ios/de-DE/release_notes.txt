@@ -1,6 +1,6 @@
-Erweiterungen, mit Remote Code 1.8 auf dem Mac:
-• Einstellungen → Erweiterungen zeigt deine Tools: auf dem Mac installieren, aktualisieren oder ausschalten
-• MRRadar-Tab: Abo-Analysen, MRR-Prognosen und Hinweise für deine RevenueCat-Apps
-• FunnelRadar-Tab: Funnel-Lecks, Bindung und aktive Nutzer für deine Mixpanel-Projekte
-• Hinweise erreichen dein iPhone, ein Tipp öffnet das Projekt
-• Promo-Studio-Tab: Videos auch als YouTube Shorts teilen, mit einem Titel von Claude (braucht Promo Studio 1.7.1)
+Remote Display, mit Remote Code 1.9 auf dem Mac:
+• Der Display-Tab zeigt die Fenster deines Macs: Wähle eins, und es füllt den Bildschirm
+• Tippen, scrollen, ziehen und schreiben, per Touch, Trackpad oder Tastatur, Fenster wechseln mit ⌘1–⌘9
+• Die Zwischenablage funktioniert in beide Richtungen
+• Koppelt über Remote Code ohne QR-Code; das Bild kommt direkt von deinem Mac, Ende-zu-Ende-verschlüsselt
+• Installiere Remote Display unter Einstellungen → Erweiterungen

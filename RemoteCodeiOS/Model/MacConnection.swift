@@ -28,6 +28,8 @@ final class MacConnection {
     let funnel = FunnelStore()
     /// Settings → Extensions (D-120).
     let extensions = ExtensionsStore()
+    /// Remote Display on the Mac (the plugin `remoteDisplay`, D-121).
+    let display = DisplayStore()
 
     @ObservationIgnored let client: MacClient
     @ObservationIgnored private var chats: [String: ChatState] = [:]
@@ -68,6 +70,7 @@ final class MacConnection {
         radar.attach(self)
         funnel.attach(self)
         extensions.attach(self)
+        display.attach(self)
     }
 
     var isConnected: Bool { state.isConnected }
@@ -438,6 +441,7 @@ extension MacConnection {
         await extensions.connected(capabilities: capabilities)
         await radar.connected(capabilities: capabilities)
         await funnel.connected(capabilities: capabilities)
+        await display.connected(capabilities: capabilities)
     }
 
     /// After an install, so a new tool's tab shows.

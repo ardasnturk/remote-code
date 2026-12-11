@@ -321,6 +321,7 @@
  "Written summaries are turned off in Remote Code settings on your Mac.": "文字摘要已在 Mac 上的 Remote Code 设置中关闭。",
  "You can also follow and approve this session on your iPhone or iPad.": "你也可以在 iPhone 或 iPad 上跟进并批准此会话。",
  "You can now start Claude Code sessions on this Mac from your device.": "你现在可以从设备上在这台 Mac 上启动 Claude Code 会话。",
+ "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.": "在 iPhone 和 iPad 上使用 Mac 的窗口，支持触控、触控板和键盘。",
  "Your iPhone can choose another model and effort for each chat.": "你的 iPhone 可以为每个聊天选择其他模型和推理强度。",
  "Your iPhone finds this Mac on the same Wi-Fi by itself; you never need to type these. Tailscale addresses are only used if you turn on Tailscale in the iPhone app.": "你的 iPhone 会在同一无线局域网中自动找到这台 Mac；你无需输入这些地址。仅当你在 iPhone App 中打开 Tailscale 时才会使用 Tailscale 地址。",
  "Your phone shows what you worked on each week. The numbers come from the session logs on this Mac; the written part is generated on this Mac by Apple Intelligence and never leaves it.": "你的手机会显示你每周的工作内容。数据来自这台 Mac 上的会话日志；文字部分由 Apple Intelligence 在这台 Mac 上生成，绝不会离开这台 Mac。",

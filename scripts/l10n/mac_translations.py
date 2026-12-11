@@ -340,5 +340,6 @@ T = {
 "Unusually busy day · %@": ("Olağandışı yoğun gün · %@", "Ungewöhnlich aktiver Tag · %@"),
 "Update to %@": ("%@ sürümüne güncelle", "Auf %@ aktualisieren"),
 "Website": ("Web sitesi", "Website"),
+"Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.": ("Mac'inizin pencereleri iPhone ve iPad'inizde; dokunarak, trackpad ve klavyeyle.", "Die Fenster deines Macs auf iPhone und iPad, per Touch, Trackpad und Tastatur."),
 }
 json.dump({k: {"tr": v[0], "de": v[1]} for k, v in T.items()}, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "mac.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)

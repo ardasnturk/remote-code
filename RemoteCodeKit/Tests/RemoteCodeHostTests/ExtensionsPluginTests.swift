@@ -20,7 +20,7 @@ import Testing
 
     @Test func catalogNamesEveryExtensionOnce() {
         let ids = ExtensionsPlugin.catalog.map(\.id)
-        #expect(Set(ids).count == 4)
+        #expect(Set(ids).count == 5)
         #expect(ExtensionsPlugin.catalog.allSatisfy { $0.website.hasPrefix("https://") })
     }
 

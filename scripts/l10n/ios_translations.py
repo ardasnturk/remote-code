@@ -730,5 +730,11 @@ T = {
 "Write with Claude": ("Claude ile Yaz", "Mit Claude schreiben"),
 "YouTube": ("YouTube", "YouTube"),
 "YouTube locked this video as private because the Google Cloud project on your Mac hasn’t passed YouTube’s API audit. It can’t be made public; after the audit, upload it again.": ("Mac'teki Google Cloud projesi YouTube'un API denetiminden geçmediği için YouTube bu videoyu gizli olarak kilitledi. Herkese açılamaz; denetimden sonra yeniden yükleyin.", "YouTube hat dieses Video als privat gesperrt, weil das Google-Cloud-Projekt auf deinem Mac die API-Prüfung von YouTube nicht bestanden hat. Es kann nicht öffentlich werden; lade es nach der Prüfung erneut hoch."),
+"Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.": ("Mac'inizin pencereleri iPhone ve iPad'inizde; dokunarak, trackpad ve klavyeyle.", "Die Fenster deines Macs auf iPhone und iPad, per Touch, Trackpad und Tastatur."),
+"Display": ("Ekran", "Display"),
+"Remote Display isn't answering": ("Remote Display yanıt vermiyor", "Remote Display antwortet nicht"),
+"Pairing with Remote Display…": ("Remote Display ile eşleştiriliyor…", "Mit Remote Display koppeln …"),
+"Opening Remote Display on your Mac…": ("Mac'inizde Remote Display açılıyor…", "Remote Display wird auf deinem Mac geöffnet …"),
+"Ask the Mac for Permission": ("Mac'ten İzin İste", "Mac um Erlaubnis bitten"),
 }
 json.dump({k: {"tr": v[0], "de": v[1]} for k, v in T.items()}, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ios.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)

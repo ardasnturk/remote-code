@@ -16,8 +16,8 @@ settings:
   base:
     DEVELOPMENT_TEAM: 5JMD3VSD7N
     CODE_SIGN_STYLE: Automatic
-    MARKETING_VERSION: "1.8.1"
-    CURRENT_PROJECT_VERSION: "29"
+    MARKETING_VERSION: "1.9.0"
+    CURRENT_PROJECT_VERSION: "30"
     SWIFT_VERSION: "6.0"
     SWIFT_STRICT_CONCURRENCY: complete
     SWIFT_EMIT_LOC_STRINGS: YES
@@ -29,6 +29,9 @@ settings:
 packages:
   RemoteCodeKit:
     path: RemoteCodeKit
+  RemoteDisplay:
+    url: https://github.com/ardasnturk/remote-display
+    from: 0.1.0
 
 targets:
   RemoteCodeMac:
@@ -99,6 +102,10 @@ targets:
     dependencies:
       - package: RemoteCodeKit
         product: RemoteCodeKit
+      - package: RemoteDisplay
+        product: RemoteDisplayKit
+      - package: RemoteDisplay
+        product: RemoteDisplayClient
     settings:
       base:
         PRODUCT_NAME: RemoteCode

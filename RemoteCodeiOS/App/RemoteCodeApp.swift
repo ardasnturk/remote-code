@@ -80,7 +80,9 @@ struct RootView: View {
                 let vitrin = shown(PluginID.vitrin) ? model.connection?.vitrin : nil
                 let radar = shown(PluginID.mrradar) ? model.connection?.radar : nil
                 let funnel = shown(PluginID.funnelradar) ? model.connection?.funnel : nil
-                if promoStudio?.isAvailable == true || vitrin?.isAvailable == true || radar?.isAvailable == true || funnel?.isAvailable == true {
+                let display = shown(PluginID.remoteDisplay) ? model.connection?.display : nil
+                if promoStudio?.isAvailable == true || vitrin?.isAvailable == true || radar?.isAvailable == true || funnel?.isAvailable == true
+                    || display?.isAvailable == true {
                     TabView(selection: $model.selectedTab) {
                         Tab("Chats", systemImage: "bubble.left.and.text.bubble.right", value: RootTab.chats) {
                             MainSplitView()
@@ -103,6 +105,11 @@ struct RootView: View {
                         if let funnel, funnel.isAvailable {
                             Tab("FunnelRadar", systemImage: "line.3.horizontal.decrease.circle", value: RootTab.funnelradar) {
                                 FunnelHomeView(store: funnel)
+                            }
+                        }
+                        if let display, display.isAvailable {
+                            Tab("Display", systemImage: "macwindow.on.rectangle", value: RootTab.display) {
+                                DisplayHomeView(store: display)
                             }
                         }
                     }

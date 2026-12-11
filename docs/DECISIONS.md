@@ -1130,3 +1130,13 @@ The sign-in stays on the Mac and the phone only gets finished reports, so the ta
 Settings on the Mac and on the phone list Promo Studio, Vitrin, MRRadar and FunnelRadar: installed or not, the version, a newer release, and a switch. `ExtensionsPlugin` holds this and is reached through the plugin messages, so the protocol stays as it is and both sides read the same answers. A switched-off extension loses its tab and its alerts; the app itself isn't touched.
 
 Installing runs on the Mac, also when the phone asks. It downloads the release's DMG from GitHub and only copies the app to Applications after the checksum, `codesign --verify --deep --strict`, the team ID and Gatekeeper pass. The phone gets a tab for each tool, so with all four there are five tabs and iOS moves the last into More.
+
+### D-121 — Remote Display as an extension
+**Status:** accepted
+
+Remote Display (a separate open-source project, `ardasnturk/remote-display`) streams Mac windows to the phone. It joins Settings → Extensions like the others, with a Display tab on the phone, but differs in two ways:
+
+* **Remote Code opens the app, not a hub tool.** macOS grants Screen Recording and Accessibility to the app that asks, so a helper started by Remote Code could neither capture nor control anything. `LocalHubPlugin` takes `tool: nil` for this: it runs `open -g` on the bundle and waits for `control.json`.
+* **Video doesn't go through Remote Code.** A window at 60 fps is far beyond what the message channel is for. The phone asks Remote Display's hub for a pairing payload (`POST /v1/pair`, through the plugin messages), pairs with Remote Display directly and streams over its own Noise IK connection. So the tab needs the Mac on the same network or on Tailscale, like Remote Code's own direct connection.
+
+The phone links the `RemoteDisplayClient` Swift package, so the tab is the same code as Remote Display's own iPhone and iPad app. Its pairing lives under its own Keychain service, apart from Remote Code's.

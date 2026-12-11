@@ -1287,6 +1287,10 @@
   "de": "Du kannst jetzt von deinem Gerät aus Claude-Code-Sitzungen auf diesem Mac starten.",
   "tr": "Artık cihazınızdan bu Mac'te Claude Code oturumları başlatabilirsiniz."
  },
+ "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.": {
+  "de": "Die Fenster deines Macs auf iPhone und iPad, per Touch, Trackpad und Tastatur.",
+  "tr": "Mac'inizin pencereleri iPhone ve iPad'inizde; dokunarak, trackpad ve klavyeyle."
+ },
  "Your iPhone can choose another model and effort for each chat.": {
   "de": "Dein iPhone kann für jeden Chat ein anderes Modell und einen anderen Aufwand wählen.",
   "tr": "iPhone'unuz her sohbet için başka bir model ve efor seçebilir."

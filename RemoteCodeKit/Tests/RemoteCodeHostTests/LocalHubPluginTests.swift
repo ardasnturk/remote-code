@@ -41,6 +41,16 @@ import Testing
         #expect(await plugin(home: home).installedTool()?.hasSuffix("Radar.app/Contents/MacOS/radar-hub") == true)
     }
 
+    @Test func findsAnAppWithoutATool() async throws {
+        let home = try folder()
+        let contents = home.appendingPathComponent("Applications/Remote Display.app/Contents")
+        try FileManager.default.createDirectory(at: contents, withIntermediateDirectories: true)
+        let plugin = LocalHubPlugin(.init(id: "display", name: "Remote Display", bundle: "Remote Display.app", tool: nil, support: "RemoteDisplay"), home: home)
+        #expect(await plugin.installedTool() == nil)
+        FileManager.default.createFile(atPath: contents.appendingPathComponent("Info.plist").path, contents: Data())
+        #expect(await plugin.installedTool()?.hasSuffix("Applications/Remote Display.app") == true)
+    }
+
     @Test func readsAnAlertFromTheHub() {
         let alert = RevenueAlert.decode(#"{"id":"x","kind":"mrrDrop","projectID":"p","projectName":"Pulse","date":0,"value":12.5,"fraction":0.1,"currency":"USD"}"#)
         #expect(alert?.kind == "mrrDrop")

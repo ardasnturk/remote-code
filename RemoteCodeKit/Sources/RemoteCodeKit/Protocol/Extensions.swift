@@ -36,9 +36,12 @@ extension PluginID {
     /// Not a tool: the list of tools, through the same messages.
     public static let extensions = "extensions"
     public static let promoStudio = "promoStudio"
+    /// Remote Display: the Mac's windows on the phone (D-121).
+    public static let remoteDisplay = "remoteDisplay"
 }
 
 extension HostCapability {
     public static let funnelradar = plugin(PluginID.funnelradar)
     public static let extensions = plugin(PluginID.extensions)
+    public static let remoteDisplay = plugin(PluginID.remoteDisplay)
 }

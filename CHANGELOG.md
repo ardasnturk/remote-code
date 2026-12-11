@@ -6,6 +6,14 @@ All notable changes to Remote Code are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.9.0] — 2026-12-11
+
+### Added
+- **Remote Display:** a new extension that shows your Mac's windows on your iPhone and iPad and
+  lets you use them by touch, trackpad and keyboard. Install it from Settings → Extensions; the
+  phone gets a Display tab, paired through Remote Code's encrypted connection with no QR code.
+  Remote Code opens the Remote Display app on the Mac when the tab needs it.
+
 ## [1.8.1] — 2026-11-10
 
 ### Added

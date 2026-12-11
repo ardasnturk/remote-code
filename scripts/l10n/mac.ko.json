@@ -321,6 +321,7 @@
  "Written summaries are turned off in Remote Code settings on your Mac.": "Mac의 Remote Code 설정에서 작성된 요약이 꺼져 있습니다.",
  "You can also follow and approve this session on your iPhone or iPad.": "iPhone 또는 iPad에서도 이 세션을 확인하고 승인할 수 있습니다.",
  "You can now start Claude Code sessions on this Mac from your device.": "이제 기기에서 이 Mac의 Claude Code 세션을 시작할 수 있습니다.",
+ "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.": "Mac의 윈도우를 iPhone과 iPad에서 터치, 트랙패드, 키보드로 사용하세요.",
  "Your iPhone can choose another model and effort for each chat.": "iPhone에서 채팅마다 다른 모델과 추론 강도를 선택할 수 있습니다.",
  "Your iPhone finds this Mac on the same Wi-Fi by itself; you never need to type these. Tailscale addresses are only used if you turn on Tailscale in the iPhone app.": "iPhone은 같은 Wi-Fi에서 이 Mac을 자동으로 찾으므로 이 주소를 입력할 필요가 없습니다. Tailscale 주소는 iPhone 앱에서 Tailscale을 켠 경우에만 사용됩니다.",
  "Your phone shows what you worked on each week. The numbers come from the session logs on this Mac; the written part is generated on this Mac by Apple Intelligence and never leaves it.": "휴대폰에 매주 작업한 내용이 표시됩니다. 숫자는 이 Mac의 세션 로그에서 가져오며, 작성된 부분은 이 Mac에서 Apple Intelligence가 생성하고 Mac 밖으로 나가지 않습니다.",

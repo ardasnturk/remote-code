@@ -40,11 +40,13 @@ public struct MacHostService: HostService {
     /// Tools on this Mac the phone can drive (D-117).
     let plugins: [String: any HostPlugin] = [
         PluginID.vitrin: VitrinPlugin(), PluginID.mrradar: Self.mrradar, PluginID.funnelradar: Self.funnelradar,
-        PluginID.extensions: Self.extensions,
+        PluginID.extensions: Self.extensions, PluginID.remoteDisplay: Self.remoteDisplay,
     ]
     static let funnelradar = LocalHubPlugin(.init(id: PluginID.funnelradar, name: "FunnelRadar", bundle: "FunnelRadar.app", tool: "funnelradar-hub", support: "FunnelRadar"))
     /// Settings → Extensions (D-120).
     public static let extensions = ExtensionsPlugin()
+    /// Remote Display has no hub tool: Remote Code opens the app (D-121).
+    static let remoteDisplay = LocalHubPlugin(.init(id: PluginID.remoteDisplay, name: "Remote Display", bundle: "Remote Display.app", tool: nil, support: "RemoteDisplay"))
     static let mrradar = LocalHubPlugin(.init(id: PluginID.mrradar, name: "MRRadar", bundle: "MRRadar.app", tool: "mrradar-hub", support: "MRRadar"))
     let cleanup: CleanupService
 

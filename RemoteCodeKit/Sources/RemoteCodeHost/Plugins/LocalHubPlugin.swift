@@ -9,6 +9,9 @@ import FoundationNetworking
 /// runs, this plugin starts the tool from the app's bundle. The app asks that tool to end when
 /// it opens, so requests look at the control file each time.
 ///
+/// An app without a tool (`tool == nil`, D-121) is opened in the background instead: Remote
+/// Display needs Screen Recording and Accessibility, which macOS grants to the app itself.
+///
 /// `GET /host/status` is answered here, because it must work with no app on the Mac.
 public actor LocalHubPlugin: HostPlugin {
     public struct Configuration: Sendable {
@@ -16,12 +19,12 @@ public actor LocalHubPlugin: HostPlugin {
         public var name: String
         /// Bundle name, e.g. `MRRadar.app`.
         public var bundle: String
-        /// The tool in `Contents/MacOS`.
-        public var tool: String
+        /// The tool in `Contents/MacOS`; nil when the app itself must run.
+        public var tool: String?
         /// Folder in Application Support.
         public var support: String
 
-        public init(id: String, name: String, bundle: String, tool: String, support: String) {
+        public init(id: String, name: String, bundle: String, tool: String?, support: String) {
             self.id = id
             self.name = name
             self.bundle = bundle
@@ -66,11 +69,16 @@ public actor LocalHubPlugin: HostPlugin {
         home.appendingPathComponent("Library/Application Support/\(configuration.support)/control.json")
     }
 
-    /// `<bundle>/Contents/MacOS/<tool>` in the folders apps install to.
+    /// `<bundle>/Contents/MacOS/<tool>` in the folders apps install to, or the bundle itself
+    /// for an app without a tool.
     func installedTool() -> String? {
         ["/Applications", home.appendingPathComponent("Applications").path]
-            .map { "\($0)/\(configuration.bundle)/Contents/MacOS/\(configuration.tool)" }
-            .first { FileManager.default.isExecutableFile(atPath: $0) }
+            .map { folder in
+                configuration.tool.map { "\(folder)/\(configuration.bundle)/Contents/MacOS/\($0)" } ?? "\(folder)/\(configuration.bundle)"
+            }
+            .first { path in
+                configuration.tool == nil ? FileManager.default.fileExists(atPath: "\(path)/Contents/Info.plist") : FileManager.default.isExecutableFile(atPath: path)
+            }
     }
 
     private func liveControl() -> Control? {
@@ -97,9 +105,15 @@ public actor LocalHubPlugin: HostPlugin {
     private func startHub() async throws -> Control {
         guard let tool = installedTool() else { throw unavailable("\(configuration.name) is not installed on this Mac.") }
         let process = Process()
-        process.executableURL = URL(fileURLWithPath: tool)
-        process.arguments = ["hub", "--attached"]
-        process.environment = await LoginShellEnvironment.capture()
+        if configuration.tool == nil {
+            // `open -g`: launch the app without bringing it to the front.
+            process.executableURL = URL(fileURLWithPath: "/usr/bin/open")
+            process.arguments = ["-g", tool]
+        } else {
+            process.executableURL = URL(fileURLWithPath: tool)
+            process.arguments = ["hub", "--attached"]
+            process.environment = await LoginShellEnvironment.capture()
+        }
         process.standardInput = FileHandle.nullDevice
         process.standardOutput = FileHandle.nullDevice
         process.standardError = FileHandle.nullDevice
@@ -108,13 +122,13 @@ public actor LocalHubPlugin: HostPlugin {
         } catch {
             throw unavailable("\(configuration.name) could not start: \(error.localizedDescription)")
         }
-        hub = process
-        for _ in 0..<100 {
+        if configuration.tool != nil { hub = process }
+        for _ in 0..<150 {
             try? await Task.sleep(for: .milliseconds(100))
             if let control = liveControl() { return control }
-            if !process.isRunning { break }
+            if configuration.tool != nil, !process.isRunning { break }
         }
-        process.terminate()
+        if configuration.tool != nil { process.terminate() }
         throw unavailable("\(configuration.name) could not start its service.")
     }
 

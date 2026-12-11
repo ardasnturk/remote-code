@@ -23,6 +23,7 @@ public actor ExtensionsPlugin: HostPlugin {
         Entry(id: PluginID.mrradar, name: "MRRadar", bundle: "MRRadar.app", repository: "ardasnturk/mrradar", asset: "MRRadar", website: "https://mrradar.ardasnturk.com"),
         Entry(id: PluginID.funnelradar, name: "FunnelRadar", bundle: "FunnelRadar.app", repository: "ardasnturk/funnelradar", asset: "FunnelRadar", website: "https://funnelradar.ardasnturk.com"),
         Entry(id: PluginID.vitrin, name: "Vitrin", bundle: "Vitrin.app", repository: "ardasnturk/vitrin", asset: "Vitrin", website: "https://vitrin.ardasnturk.com"),
+        Entry(id: PluginID.remoteDisplay, name: "Remote Display", bundle: "Remote Display.app", repository: "ardasnturk/remote-display", asset: "RemoteDisplay", website: "https://remote-display.ardasnturk.com"),
         Entry(id: PluginID.promoStudio, name: "Promo Studio", bundle: "Promo Studio.app", repository: "ardasnturk/promo-studio", asset: "PromoStudio", website: "https://promo.ardasnturk.com"),
     ]
 

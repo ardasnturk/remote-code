@@ -7,6 +7,7 @@ private enum ExtensionText {
         case PluginID.mrradar: "Subscription analytics, forecasts and alerts for your RevenueCat apps."
         case PluginID.funnelradar: "Funnel leaks, retention and alerts for your Mixpanel projects."
         case PluginID.vitrin: "App Store listings, screenshots and App Store Connect."
+        case PluginID.remoteDisplay: "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard."
         default: "Short videos and posts, written and rendered with Claude Code."
         }
     }
@@ -14,6 +15,7 @@ private enum ExtensionText {
     static func symbol(_ id: String) -> String {
         switch id {
         case PluginID.mrradar: "chart.line.uptrend.xyaxis"
+        case PluginID.remoteDisplay: "macwindow.on.rectangle"
         case PluginID.funnelradar: "line.3.horizontal.decrease.circle"
         case PluginID.vitrin: "storefront"
         default: "sparkles.tv"

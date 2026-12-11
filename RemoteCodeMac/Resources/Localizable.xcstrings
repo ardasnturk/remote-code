@@ -18677,6 +18677,64 @@
         }
       }
     },
+    "Your Mac's windows on your iPhone and iPad, by touch, trackpad and keyboard.": {
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Fenster deines Macs auf iPhone und iPad, per Touch, Trackpad und Tastatur."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las ventanas de tu Mac en tu iPhone y iPad, con toques, trackpad y teclado."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les fenêtres de votre Mac sur votre iPhone et iPad, au toucher, au trackpad et au clavier."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le finestre del Mac su iPhone e iPad, con tocchi, trackpad e tastiera."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "MacのウインドウをiPhoneとiPadで。タッチ、トラックパッド、キーボードで操作できます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac의 윈도우를 iPhone과 iPad에서 터치, 트랙패드, 키보드로 사용하세요."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As janelas do seu Mac no iPhone e no iPad, com toque, trackpad e teclado."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac'inizin pencereleri iPhone ve iPad'inizde; dokunarak, trackpad ve klavyeyle."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 iPhone 和 iPad 上使用 Mac 的窗口，支持触控、触控板和键盘。"
+          }
+        }
+      }
+    },
     "Your iPhone can choose another model and effort for each chat.": {
       "localizations": {
         "de": {
