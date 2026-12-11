@@ -5,8 +5,8 @@
 #
 # `version` and `sha256` are updated by scripts/prepare-release.sh.
 cask "remote-code" do
-  version "1.8.0"
-  sha256 "4177a5893fd547a891a9868b139132536df6ba84ab1c5a438012a44053c41c56"
+  version "1.9.0"
+  sha256 "58ce3a83538dfeb8d3859c8bc67076638a97d20b05b3a1902ccf00848e635ddd"
 
   url "https://github.com/ardasnturk/remote-code/releases/download/v#{version}/RemoteCode-#{version}.dmg"
   name "Remote Code"
