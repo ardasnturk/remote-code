@@ -5,7 +5,8 @@ import Testing
 
 @Suite struct LocalHubPluginTests {
     private func plugin(home: URL) -> LocalHubPlugin {
-        LocalHubPlugin(.init(id: "radar", name: "Radar", bundle: "Radar.app", tool: "radar-hub", support: "Radar"), home: home)
+        LocalHubPlugin(.init(id: "radar", name: "Radar", bundle: "Radar.app", tool: "radar-hub", support: "Radar"), home: home,
+                       applications: home.appendingPathComponent("System Applications").path)
     }
 
     private func folder() throws -> URL {
@@ -45,7 +46,8 @@ import Testing
         let home = try folder()
         let contents = home.appendingPathComponent("Applications/Remote Display.app/Contents")
         try FileManager.default.createDirectory(at: contents, withIntermediateDirectories: true)
-        let plugin = LocalHubPlugin(.init(id: "display", name: "Remote Display", bundle: "Remote Display.app", tool: nil, support: "RemoteDisplay"), home: home)
+        let plugin = LocalHubPlugin(.init(id: "display", name: "Remote Display", bundle: "Remote Display.app", tool: nil, support: "RemoteDisplay"), home: home,
+                                    applications: home.appendingPathComponent("System Applications").path)
         #expect(await plugin.installedTool() == nil)
         FileManager.default.createFile(atPath: contents.appendingPathComponent("Info.plist").path, contents: Data())
         #expect(await plugin.installedTool()?.hasSuffix("Applications/Remote Display.app") == true)

@@ -1,7 +1,4 @@
-Remote Display, besser:
-• Eine schwebende Taste öffnet die Fenster und den Bildschirm deines Macs von überall in der App, anstelle des Display-Tabs; zieh sie an eine Seite
-• Halte einen Finger auf dem Bild für einen Ring mit Aktionen: Rechts-, Doppel- und Dreifachklick, Kopieren und Einsetzen, Widerrufen, Spaces, Zoom und Fenster
-• Zeig bis zu vier Fenster gleichzeitig nebeneinander
-• Zieh mit drei Fingern, um zwischen den Schreibtischen und Vollbild-Apps deines Macs zu wechseln, oder nach oben für Mission Control
-• Öffne und schließe die Tastatur mit einem Tippen in der Bearbeitungsleiste
-• Die Display-Bildschirme passen jetzt zum Rest von Remote Code
+Korrekturen in Remote Display:
+• Wenn dein Mac seine Fenster nicht zeigen kann, sagt der Display-Bildschirm jetzt warum und wie du es behebst, statt leer zu bleiben
+• „Keine Fenster“ verdeckt die Liste der Apps nicht mehr
+• Remote Display 0.1.6 für den Mac startet sich nach einem Update selbst neu, damit seine Fenster nicht verschwinden

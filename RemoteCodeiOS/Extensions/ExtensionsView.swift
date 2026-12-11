@@ -74,6 +74,7 @@ struct ExtensionsView: View {
                     Text("Installing on your Mac…").font(.caption).foregroundStyle(.secondary)
                 } else if !item.installed {
                     Button("Install on Mac") { install(item) }.buttonStyle(.borderedProminent).controlSize(.small)
+                        .accessibilityIdentifier("install.\(item.id)")
                 } else if item.hasUpdate, let latest = item.latestVersion {
                     Button("Update to \(latest)") { install(item) }.buttonStyle(.bordered).controlSize(.small)
                 }

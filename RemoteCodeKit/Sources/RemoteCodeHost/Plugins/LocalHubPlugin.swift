@@ -42,14 +42,18 @@ public actor LocalHubPlugin: HostPlugin {
 
     public nonisolated let configuration: Configuration
     private let home: URL
+    /// The system-wide Applications folder; tests point it elsewhere.
+    private let applications: String
     private let session: URLSession
     private let streaming: URLSession
     private var hub: Process?
     private var starting: Task<Control, Error>?
 
-    public init(_ configuration: Configuration, home: URL = FileManager.default.homeDirectoryForCurrentUser) {
+    public init(_ configuration: Configuration, home: URL = FileManager.default.homeDirectoryForCurrentUser,
+                applications: String = "/Applications") {
         self.configuration = configuration
         self.home = home
+        self.applications = applications
         let config = URLSessionConfiguration.ephemeral
         config.timeoutIntervalForRequest = 120
         config.connectionProxyDictionary = [:]
@@ -72,7 +76,7 @@ public actor LocalHubPlugin: HostPlugin {
     /// `<bundle>/Contents/MacOS/<tool>` in the folders apps install to, or the bundle itself
     /// for an app without a tool.
     func installedTool() -> String? {
-        ["/Applications", home.appendingPathComponent("Applications").path]
+        [applications, home.appendingPathComponent("Applications").path]
             .map { folder in
                 configuration.tool.map { "\(folder)/\(configuration.bundle)/Contents/MacOS/\($0)" } ?? "\(folder)/\(configuration.bundle)"
             }

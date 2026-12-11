@@ -1,7 +1,4 @@
-Remote Display, better:
-• A floating button opens your Mac's windows and screen from anywhere in the app, in place of the Display tab; drag it to either side
-• Hold a finger on the picture for a ring of actions: right, double and triple click, copy and paste, undo, Spaces, zoom and windows
-• Show up to four windows at once, side by side
-• Drag three fingers to move between your Mac's desktops and full-screen apps, or up for Mission Control
-• Open and close the keyboard with one tap in the edit bar
-• The Display screens now match the rest of Remote Code
+Fixes in Remote Display:
+• When your Mac can't show its windows, the Display screen now tells you why and how to fix it, instead of looking empty
+• "No windows" no longer covers the list of apps
+• Remote Display 0.1.6 for Mac restarts itself after an update, so its windows don't disappear

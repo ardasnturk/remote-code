@@ -142,7 +142,7 @@ final class RemoteCodeUITests: XCTestCase {
         XCTAssertTrue(app.scrollToElement(link))
         link.tap()
         XCTAssertTrue(app.staticTexts["FunnelRadar"].waitForExistence(timeout: 10))
-        let install = app.buttons["Install on Mac"]
+        let install = app.buttons["install.funnelradar"]
         XCTAssertTrue(install.waitForExistence(timeout: 5))
         let shot = XCTAttachment(screenshot: app.screenshot())
         shot.name = "extensions"

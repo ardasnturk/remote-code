@@ -6,6 +6,16 @@ All notable changes to Remote Code are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.9.2] — 2026-12-11
+
+iPhone and iPad only; the Mac app stays at 1.9.1.
+
+### Fixed
+- **Remote Display 0.1.6:** when Remote Display on the Mac can't show its windows (macOS stops
+  letting it see the screen after it's updated while running), the Display screen says so and how
+  to fix it, instead of showing an empty list with "No windows" over the apps. Remote Display 0.1.6
+  on the Mac restarts itself after an update, which prevents it.
+
 ## [1.9.1] — 2026-12-11
 
 ### Added
