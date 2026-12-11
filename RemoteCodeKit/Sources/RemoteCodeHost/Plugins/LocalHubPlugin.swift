@@ -128,8 +128,12 @@ public actor LocalHubPlugin: HostPlugin {
             if let control = liveControl() { return control }
             if configuration.tool != nil, !process.isRunning { break }
         }
-        if configuration.tool != nil { process.terminate() }
-        throw unavailable("\(configuration.name) could not start its service.")
+        if configuration.tool != nil {
+            process.terminate()
+            throw unavailable("\(configuration.name) could not start its service.")
+        }
+        // The app is open but left no control file to reach it by (an older copy took it over).
+        throw unavailable("\(configuration.name) didn't answer. Quit it on the Mac and open it again.")
     }
 
     public func send(_ request: PluginRequest) async throws -> PluginResponse {

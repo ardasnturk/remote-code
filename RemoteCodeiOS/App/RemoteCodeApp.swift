@@ -64,6 +64,14 @@ struct RootView: View {
         }
     }
 
+    /// Remote Display, when it is on the Mac and turned on in Extensions. It opens from a
+    /// floating button over every tab rather than taking a tab of its own.
+    private var display: DisplayStore? {
+        guard model.hasPairedMac, model.identityError == nil, model.connection?.extensions.isEnabled(PluginID.remoteDisplay) ?? true,
+              let display = model.connection?.display, display.isAvailable else { return nil }
+        return display
+    }
+
     var body: some View {
         @Bindable var model = model
         Group {
@@ -80,9 +88,7 @@ struct RootView: View {
                 let vitrin = shown(PluginID.vitrin) ? model.connection?.vitrin : nil
                 let radar = shown(PluginID.mrradar) ? model.connection?.radar : nil
                 let funnel = shown(PluginID.funnelradar) ? model.connection?.funnel : nil
-                let display = shown(PluginID.remoteDisplay) ? model.connection?.display : nil
-                if promoStudio?.isAvailable == true || vitrin?.isAvailable == true || radar?.isAvailable == true || funnel?.isAvailable == true
-                    || display?.isAvailable == true {
+                if promoStudio?.isAvailable == true || vitrin?.isAvailable == true || radar?.isAvailable == true || funnel?.isAvailable == true {
                     TabView(selection: $model.selectedTab) {
                         Tab("Chats", systemImage: "bubble.left.and.text.bubble.right", value: RootTab.chats) {
                             MainSplitView()
@@ -107,11 +113,6 @@ struct RootView: View {
                                 FunnelHomeView(store: funnel)
                             }
                         }
-                        if let display, display.isAvailable {
-                            Tab("Display", systemImage: "macwindow.on.rectangle", value: RootTab.display) {
-                                DisplayHomeView(store: display)
-                            }
-                        }
                     }
                     // The tab bar wears the open plugin's color
                     .tint(tabTint)
@@ -120,6 +121,14 @@ struct RootView: View {
                 }
             } else {
                 WelcomeView()
+            }
+        }
+        .overlay {
+            if display != nil { DisplayLauncher { model.isPresentingDisplay = true } }
+        }
+        .fullScreenCover(isPresented: $model.isPresentingDisplay) {
+            if let display {
+                DisplayHomeView(store: display) { model.isPresentingDisplay = false }
             }
         }
         .sheet(isPresented: $model.isPresentingPairing) {

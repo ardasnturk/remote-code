@@ -9,7 +9,7 @@ import SwiftUI
 ///
 /// Pairing goes through Remote Code's encrypted channel: `POST /v1/pair` on Remote Display's
 /// hub answers the same payload as its QR code. The picture then comes straight from Remote
-/// Display on the Mac, over its own Noise-encrypted connection, so this tab needs the Mac on
+/// Display on the Mac, over its own Noise-encrypted connection, so this needs the Mac on
 /// the same network or on Tailscale.
 @MainActor
 @Observable
@@ -114,46 +114,5 @@ final class DisplayStore {
             throw MacClientError.unexpectedResponse("plugin")
         }
         return try JSONDecoder().decode(T.self, from: result.body)
-    }
-}
-
-/// The Display tab: Remote Display's overview and windows inside Remote Code.
-struct DisplayHomeView: View {
-    let store: DisplayStore
-
-    var body: some View {
-        Group {
-            switch store.phase {
-            case .ready:
-                DisplayRootView(model: store.model, accessory: store.needsPermissions ? AnyView(permissionsButton) : nil)
-            case .failed(let message):
-                NavigationStack {
-                    ContentUnavailableView {
-                        Label("Remote Display isn't answering", systemImage: "macwindow.badge.plus")
-                    } description: {
-                        Text(message)
-                    } actions: {
-                        Button("Try Again") { Task { await store.open() } }
-                            .buttonStyle(.borderedProminent)
-                    }
-                    .navigationTitle("Display")
-                }
-            case .idle, .opening, .pairing:
-                NavigationStack {
-                    ProgressView(store.phase == .pairing ? String(localized: "Pairing with Remote Display…") : String(localized: "Opening Remote Display on your Mac…"))
-                        .frame(maxWidth: .infinity, maxHeight: .infinity)
-                        .navigationTitle("Display")
-                }
-            }
-        }
-        .task { await store.open() }
-    }
-
-    private var permissionsButton: some View {
-        Button {
-            Task { await store.requestPermissions() }
-        } label: {
-            Label("Ask the Mac for Permission", systemImage: "lock.shield")
-        }
     }
 }

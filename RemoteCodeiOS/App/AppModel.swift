@@ -43,6 +43,8 @@ final class AppModel {
     /// A Mac screen opened by a notification (storage D-115, activity D-116).
     var presentedMacScreen: MacScreenLink.Screen?
     var isPresentingInsights = false
+    /// Remote Display's screens, opened from the floating button.
+    var isPresentingDisplay = false
     var isPresentingPairing = false
     /// A `pilothouse://pair` link opened from outside (Camera app, paste).
     var incomingPairingLink: String?
@@ -259,5 +261,5 @@ final class AppModel {
 
 /// Tabs of the root view when Promo Studio or Vitrin is available.
 enum RootTab: Hashable {
-    case chats, promoStudio, vitrin, mrradar, funnelradar, display
+    case chats, promoStudio, vitrin, mrradar, funnelradar
 }

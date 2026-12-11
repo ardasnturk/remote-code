@@ -6,6 +6,22 @@ All notable changes to Remote Code are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.9.1] — 2026-12-11
+
+### Added
+- **Remote Display 0.1.4:** hold a finger on the picture for a ring of actions (clicks, edit
+  commands, Spaces, view and windows), with haptic feedback; up to four windows at once; three- or
+  four-finger drags move between the Mac's desktops and full-screen apps; a keyboard button in the
+  edit bar opens and closes the keyboard with one tap.
+
+### Changed
+- The Display tab is now a floating button that opens Remote Display from every tab. Drag it to
+  either side; it remembers where you left it.
+- The Display screens use Remote Code's gradient background and glass cards.
+
+### Fixed
+- When an app on the Mac leaves no way to reach it, the message now says to quit it and open it again.
+
 ## [1.9.0] — 2026-12-11
 
 ### Added

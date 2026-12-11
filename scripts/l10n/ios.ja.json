@@ -565,6 +565,7 @@
  "Showing the %@ most recently changed of %@ saved funnels. Each one costs queries.": "保存済みの%2$@個のファネルのうち、最近変更された%1$@個を表示しています。1つごとにクエリを使います。",
  "Shows the details": "詳細を表示します",
  "Shows what the sub-agent is doing": "サブエージェントの動作を表示します",
+ "Shows your Mac's windows and screen.": "Macのウインドウと画面を表示します。",
  "Sign In": "ログイン",
  "Sign In with Facebook": "Facebookでログイン",
  "Sign in again in FunnelRadar on your Mac.": "MacのFunnelRadarで再度サインインしてください。",

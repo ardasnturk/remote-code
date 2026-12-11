@@ -1,7 +1,7 @@
-Remote Display, mit Remote Code 1.9 auf dem Mac:
-• Der Display-Tab zeigt die Fenster deines Macs oder seinen ganzen Bildschirm: Wähle eins, und es füllt den Bildschirm
-• Dreh dein iPhone für den Vollbildmodus zur Seite; zoome mit zwei Fingern
-• Tippen, scrollen, ziehen und schreiben, per Touch, Trackpad oder Tastatur, Fenster wechseln mit ⌘1–⌘9
-• Die Zwischenablage funktioniert in beide Richtungen
-• Koppelt über Remote Code ohne QR-Code; das Bild kommt direkt von deinem Mac, Ende-zu-Ende-verschlüsselt
-• Installiere Remote Display unter Einstellungen → Erweiterungen
+Remote Display, besser:
+• Eine schwebende Taste öffnet die Fenster und den Bildschirm deines Macs von überall in der App, anstelle des Display-Tabs; zieh sie an eine Seite
+• Halte einen Finger auf dem Bild für einen Ring mit Aktionen: Rechts-, Doppel- und Dreifachklick, Kopieren und Einsetzen, Widerrufen, Spaces, Zoom und Fenster
+• Zeig bis zu vier Fenster gleichzeitig nebeneinander
+• Zieh mit drei Fingern, um zwischen den Schreibtischen und Vollbild-Apps deines Macs zu wechseln, oder nach oben für Mission Control
+• Öffne und schließe die Tastatur mit einem Tippen in der Bearbeitungsleiste
+• Die Display-Bildschirme passen jetzt zum Rest von Remote Code

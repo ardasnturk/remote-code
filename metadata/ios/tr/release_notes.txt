@@ -1,7 +1,7 @@
-Mac'te Remote Code 1.9 ile Remote Display:
-• Ekran sekmesi Mac'inizin pencerelerini ya da tüm ekranını gösterir: birini seçin, ekranınızı doldursun
-• iPhone'u yan çevirince tam ekran; iki parmakla yakınlaştırın
-• Dokunarak, trackpad'le ya da klavyeyle tıklayın, kaydırın, sürükleyin ve yazın; ⌘1–⌘9 ile pencere değiştirin
-• Pano iki yönde çalışır
-• Remote Code üzerinden QR kodsuz eşleşir; görüntü doğrudan Mac'inizden, uçtan uca şifreli gelir
-• Remote Display'i Ayarlar → Eklentiler'den kurun
+Daha iyi bir Remote Display:
+• Ekran sekmesinin yerine gelen yüzen düğme, Mac'inizin pencerelerini ve ekranını uygulamanın her yerinden açar; istediğiniz kenara sürükleyin
+• Görüntüye parmağınızı basılı tutun, çevresinde eylemler halkası açılsın: sağ, çift ve üç kez tık, kopyala ve yapıştır, geri al, masaüstleri, yakınlaştırma ve pencereler
+• Dört pencereye kadar aynı anda, yan yana görün
+• Mac'inizin masaüstleri ve tam ekran uygulamaları arasında üç parmakla kaydırarak geçin, yukarı kaydırınca Mission Control açılsın
+• Klavyeyi düzen çubuğundaki tek dokunuşla açıp kapatın
+• Ekran sayfaları artık Remote Code'un geri kalanıyla aynı tasarımda

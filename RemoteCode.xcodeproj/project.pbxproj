@@ -135,6 +135,7 @@
 		B41C8FAA53046C472875BEE3 /* MenuContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15A0E6A65A9E89382EB5D4E0 /* MenuContentView.swift */; };
 		B4E214773480D4F1F036612B /* DisplayStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2EA5FFF3D4D0720804BF44DE /* DisplayStore.swift */; };
 		B5BC4F7587CDE42B15F67358 /* ReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76A5542D4AB826868B0B96AB /* ReviewView.swift */; };
+		B8D149C551952E792A8E2859 /* DisplayViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66FD03A1BF8F1BF9BA9BDC55 /* DisplayViews.swift */; };
 		BE45A228C9F446C04F78BD7C /* RemoteCodeHost in Frameworks */ = {isa = PBXBuildFile; productRef = 867556BE89FFC0C38CB1DEAF /* RemoteCodeHost */; };
 		C455C3615E72AECFE7DF2852 /* InsightsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A189C166B13FF5725B74C867 /* InsightsViews.swift */; };
 		C759AB26EBEDDC1C0A2E09B7 /* AppController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1ED71FFBE1731AB49F57EB0A /* AppController.swift */; };
@@ -267,6 +268,7 @@
 		659597E82225021EBA9B8EFE /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
 		65B8E3B36E9FC9A21CB33988 /* Attachments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attachments.swift; sourceTree = "<group>"; };
 		6658EF8638B573BA83909F51 /* PromoStudioPeopleSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PromoStudioPeopleSection.swift; sourceTree = "<group>"; };
+		66FD03A1BF8F1BF9BA9BDC55 /* DisplayViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DisplayViews.swift; sourceTree = "<group>"; };
 		6906FD5BE38037811821FA06 /* ProjectSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectSession.swift; sourceTree = "<group>"; };
 		6AE738C2DF14A593DB3CFC1B /* AccountForm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccountForm.swift; sourceTree = "<group>"; };
 		6BCE0B24D7668F977B01DE93 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -636,6 +638,7 @@
 			isa = PBXGroup;
 			children = (
 				2EA5FFF3D4D0720804BF44DE /* DisplayStore.swift */,
+				66FD03A1BF8F1BF9BA9BDC55 /* DisplayViews.swift */,
 			);
 			path = RemoteDisplay;
 			sourceTree = "<group>";
@@ -1125,6 +1128,7 @@
 				0493074DECB78A3DE2E3353F /* DesignSystem.swift in Sources */,
 				23A6B30F518E34162AB6F283 /* DesignView.swift in Sources */,
 				B4E214773480D4F1F036612B /* DisplayStore.swift in Sources */,
+				B8D149C551952E792A8E2859 /* DisplayViews.swift in Sources */,
 				E07105CAE4629F507B94FA97 /* ExtensionsStore.swift in Sources */,
 				3569CF79652DCE9A4AB42C98 /* ExtensionsView.swift in Sources */,
 				A10B7E9AABF9BB7D960F2E00 /* FlowView.swift in Sources */,
@@ -1385,7 +1389,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 31;
+				CURRENT_PROJECT_VERSION = 32;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = 5JMD3VSD7N;
@@ -1409,7 +1413,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.9.0;
+				MARKETING_VERSION = 1.9.1;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -1481,7 +1485,7 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 31;
+				CURRENT_PROJECT_VERSION = 32;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = 5JMD3VSD7N;
@@ -1499,7 +1503,7 @@
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 15.0;
-				MARKETING_VERSION = 1.9.0;
+				MARKETING_VERSION = 1.9.1;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -1574,7 +1578,7 @@
 			repositoryURL = "https://github.com/ardasnturk/remote-display";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 0.1.1;
+				minimumVersion = 0.1.4;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

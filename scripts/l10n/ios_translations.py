@@ -736,5 +736,6 @@ T = {
 "Pairing with Remote Display…": ("Remote Display ile eşleştiriliyor…", "Mit Remote Display koppeln …"),
 "Opening Remote Display on your Mac…": ("Mac'inizde Remote Display açılıyor…", "Remote Display wird auf deinem Mac geöffnet …"),
 "Ask the Mac for Permission": ("Mac'ten İzin İste", "Mac um Erlaubnis bitten"),
+"Shows your Mac's windows and screen.": ("Mac'inizin pencerelerini ve ekranını gösterir.", "Zeigt die Fenster und den Bildschirm deines Macs."),
 }
 json.dump({k: {"tr": v[0], "de": v[1]} for k, v in T.items()}, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ios.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
